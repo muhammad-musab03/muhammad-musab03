@@ -72,7 +72,7 @@
 |🐺 WOLF AI | An AI-powered chatbot built with Python and Streamlit, featuring conversational memory, persistent chat history, and a modern interactive interface | Python, Streamlit, OpenAI API, JSON, Conversational AI |
 | 🐍 SNAKES AI | An AI-powered RAG document assistant that summarizes PDF documents and answers questions based on their content using AI | Python, Streamlit, Groq API, RAG, LLMs, PDF Processing |
 | 🦅 NEXORA AI | An AI-powered chatbot and RAG document assistant that answers questions, explains concepts, summarizes information, and interacts with PDF, Word, and text documents using AI | Python, Streamlit, Groq API, RAG, LLMs, ChromaDB, Conversational AI |
-
+| 🎓 EduSphere | An AI-powered teaching and classroom management platform that helps educators manage student records, attendance, generate quizzes and assignments, prepare lesson plans, organise class notes, and track academic progress using AI | Python, Streamlit, Groq API, LangChain, SQLite, Hugging Face, FAISS, Generative AI |
 </div>
 
 ### 📊 GitHub Stats
